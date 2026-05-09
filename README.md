@@ -8,6 +8,7 @@ A simplified URL-shortening service built with Node.js and Express. It features 
 - **In-Memory Storage**: Simple mapping without external database dependencies.
 - **Redirection**: Seamless 302 redirects to prevent browser caching.
 - **Click Tracking**: Tracks total clicks for each short URL, viewable and refreshable in the UI.
+- **Expiry Support**: Short codes expire after 24 hours and are handled gracefully as invalid/expired.
 - **Graceful Error Handling**: Manages invalid or expired links gracefully.
 - **Premium UI**: Dark mode, glassmorphism aesthetics, and smooth animations.
 
