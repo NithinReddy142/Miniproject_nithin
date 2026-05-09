@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini URL Shortener</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1>URL Shortener</h1>
+            <p>Paste a long URL to generate a sleek short link.</p>
+        </header>
+
+        <main>
+            <div id="error-message" class="error hidden"></div>
+            
+            <form id="shorten-form">
+                <div class="input-group">
+                    <input type="url" id="long-url" placeholder="https://example.com/very/long/url..." required>
+                    <button type="submit" id="submit-btn">Shorten</button>
+                </div>
+            </form>
+
+            <div id="result-card" class="result-card hidden">
+                <h2>Your Shortened Link</h2>
+                <div class="short-url-box">
+                    <a id="short-url" href="#" target="_blank"></a>
+                    <button id="copy-btn" title="Copy to clipboard">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    </button>
+                </div>
+                
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-label">Total Clicks</span>
+                        <span id="click-count" class="stat-value">0</span>
+                    </div>
+                    <button id="refresh-stats" title="Refresh Stats">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
