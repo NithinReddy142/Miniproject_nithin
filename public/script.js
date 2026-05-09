@@ -57,6 +57,12 @@ document.addEventListener('DOMContentLoaded', () => {
             
             resultCard.classList.remove('hidden');
             urlInput.value = '';
+            
+            // Auto-refresh stats every 2 seconds
+            if (window.pollingInterval) clearInterval(window.pollingInterval);
+            window.pollingInterval = setInterval(() => {
+                refreshStatsBtn.click();
+            }, 2000);
 
         } catch (err) {
             showError(err.message);
